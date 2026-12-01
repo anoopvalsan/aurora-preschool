@@ -26,7 +26,7 @@ $$('[data-program]').forEach(button=>button.addEventListener('click',()=>{
  $('#program-content').innerHTML=`<div class="modal-icon">${icon(p.icon)}</div><p class="eyebrow">${p.age}</p><h2>${p.name}</h2><p>${p.description}</p><h3>Room for discovery</h3><ul>${p.activities.map(a=>`<li>${a}</li>`).join('')}</ul><p class="small-note">Illustrative program content. Discuss availability and the right fit at your visit.</p>`;
  $('#visit-form select').value=p.age;openDialog($('#program-dialog'));
 }));
-function visit(){openDialog($('#visit-dialog'));}
+function visit(){$('#visit-form').hidden=false;$('#enquiry-result').hidden=true;openDialog($('#visit-dialog'));}
 $$('[data-visit]').forEach(button=>button.addEventListener('click',visit));
 $('#program-visit').addEventListener('click',()=>{$('#program-dialog').close();visit();});
 $('#privacy-open').addEventListener('click',()=>openDialog($('#privacy-dialog')));
