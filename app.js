@@ -23,7 +23,7 @@ $$('dialog').forEach(dialog=>{
 });
 $$('[data-program]').forEach(button=>button.addEventListener('click',()=>{
  const p=programs[Number(button.dataset.program)];
- $('#program-content').innerHTML=`<div class="modal-icon">${icon(p.icon)}</div><p class="eyebrow">${p.age}</p><h2>${p.name}</h2><p>${p.description}</p><h3>Room for discovery</h3><ul>${p.activities.map(a=>`<li>${a}</li>`).join('')}</ul><p class="small-note">Illustrative program content. Discuss availability and the right fit at your visit.</p>`;
+ $('#program-content').innerHTML=`<div class="modal-icon">${icon(p.icon)}</div><p class="eyebrow">${p.age}</p><h2 id="program-title">${p.name}</h2><p>${p.description}</p><h3>Room for discovery</h3><ul>${p.activities.map(a=>`<li>${a}</li>`).join('')}</ul><p class="small-note">Illustrative program content. Discuss availability and the right fit at your visit.</p>`;
  $('#visit-form select').value=p.age;openDialog($('#program-dialog'));
 }));
 function visit(){$('#visit-form').hidden=false;$('#enquiry-result').hidden=true;openDialog($('#visit-dialog'));}
