@@ -8,3 +8,20 @@
 .hero-copy{animation:auroraEnter .7s ease-out both}.hero-art{animation:auroraEnter .9s .1s ease-out both}@keyframes auroraEnter{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
 @media(max-width:540px){.program-card p,.care-grid p,.day-event p,.faq-list details p{font-size:.95rem}.age,.program-link,.eyebrow,.section-heading .eyebrow,.hero-copy .eyebrow,.day-note,.board-footer,.footer-grid h3,.footer-grid>div>a:not(.brand),.footer-link{font-size:.875rem}.program-link{flex-wrap:wrap}.program-link span{margin-left:auto}.small-note,.form-note,.footer-bottom p,.footer-bottom .footer-link,.footer-grid .contact-note{font-size:.82rem}.hero-benefits span{font-size:.75rem}.hero-benefits{gap:13px}.values-strip>span{font-size:.8rem}#day-panel{min-height:410px}}
 @media(max-width:360px){.nav-visit{display:none}.menu-toggle{margin-left:auto}.program-grid{grid-template-columns:1fr}.program-card{padding:27px}.program-card p{font-size:1rem}.program-card h3{font-size:1.65rem}.program-icon{margin-block:23px 17px}.program-link{font-size:.9rem}.hero-benefits{gap:8px}.hero-benefits span{font-size:.7rem}}
+
+/* A brighter paint-box palette for each stage of discovery. */
+.program-card{--card-accent:#5530ad;--card-shadow:#5634ae;overflow:hidden;border:2px solid #ffffffa6;box-shadow:0 8px 0 color-mix(in srgb,var(--card-shadow) 22%,white),0 18px 30px color-mix(in srgb,var(--card-shadow) 12%,transparent);isolation:isolate}
+.program-card.lavender{background:#bda0f4;color:#402477;--card-accent:#5530ad;--card-shadow:#7350c4}
+.program-card.green{background:#a6dd9a;color:#244e2b;--card-accent:#2e683c;--card-shadow:#438b50}
+.program-card.yellow{background:#ffcf58;color:#704006;--card-accent:#89500a;--card-shadow:#d39412}
+.program-card.pink{background:#ff9db7;color:#722442;--card-accent:#9b2c57;--card-shadow:#cf507b}
+.program-card:before{content:'';position:absolute;width:160px;height:160px;border:22px solid #ffffff35;border-radius:50%;right:-65px;top:55px;z-index:-1;transition:transform .4s ease}
+.program-card:after{content:'';position:absolute;width:100px;height:100px;background:#ffffff24;border-radius:33px;right:-22px;bottom:55px;rotate:25deg;z-index:-1}
+.program-card:hover{box-shadow:0 12px 0 color-mix(in srgb,var(--card-shadow) 25%,white),0 25px 40px color-mix(in srgb,var(--card-shadow) 20%,transparent)}
+.program-card:hover:before{transform:translate(-8px,8px) scale(1.08)}
+.program-card h3{color:#26204b}.program-card p{color:#393047}.program-card .age{background:#ffffffd9;color:var(--card-accent);box-shadow:0 3px 0 #ffffff32}
+.program-card .program-icon{background:#ffffffb8;border:2px solid #ffffffa8;border-radius:22px;padding:12px;width:82px;height:82px;color:var(--card-accent);box-shadow:0 7px 0 color-mix(in srgb,var(--card-shadow) 16%,transparent);transition:transform .25s}
+.program-card:hover .program-icon{transform:rotate(-7deg)}
+.program-card .program-link{color:var(--card-accent)}.program-card .program-link span{background:var(--card-accent);color:white;border-color:transparent;box-shadow:0 3px 0 #26204b16}
+@media(max-width:540px){.program-card .program-icon{width:66px;height:66px;padding:10px;border-radius:18px}.program-card:before{right:-100px}.program-card:after{width:70px;height:70px;right:-35px}}
+@media(prefers-reduced-motion:reduce){.program-card:hover .program-icon{transform:none}}
